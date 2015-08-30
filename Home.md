@@ -2,6 +2,8 @@ With the move to Computer Science in School's I was tasked with giving students 
 
 To explore how this was achieved use the links in the sidebar. To get started and build your own automated dual boot system see xpage 
 
+This repository will grow as our Linux desktop environment expands.
+
 ## Features
 
 * Cobbler PXE Boot
