@@ -1,13 +1,13 @@
 ### Automated Install
-* [Getting Started](getting-started.md)
-* [Server Installation](server.md)
-* [Cobbler Setup](cobbler-setup.md)
-* [Fabric Setup](fabric-setup.md)
-* [Workstation Setup](workstation-setup.md)
+* [Getting Started](getting-started)
+* [Server Installation](server)
+* [Cobbler Setup](cobbler-setup)
+* [Fabric Setup](fabric-setup)
+* [Workstation Setup](workstation-setup)
 
 ### Manual Install
-* [Ubuntu Installation](ubuntu-installation.md)
-* [Bootloader](bootloader.md)
-* [Domain Integration](domain-integration.md)
-* [Mount Home Directory](home-directory.md)
-* [Managing Dotfiles](dotfiles.md)
+* [Ubuntu Installation](ubuntu-installation)
+* [Bootloader](bootloader)
+* [Domain Integration](domain-integration)
+* [Mount Home Directory](home-directory)
+* [Managing Dotfiles](dotfiles)
