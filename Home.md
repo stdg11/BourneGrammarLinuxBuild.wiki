@@ -14,6 +14,10 @@ This repository will grow as our Linux desktop environment expands.
 * Boot to cli then startx
 * Fabric systems management
 
+## Getting Started
+
+I would reccomend [setting up a single workstation](ubuntu-installation) before building the [server](getting-started).
+
 ## Contact
 
 If you have any questions or wish to contribute get in touch [dan@t0xic.me](mailto:dan@t0xic.me).
