@@ -3,11 +3,11 @@
 
 ***
 Breakdown coming soon
-~~* [Getting Started](getting-started)~~
-~~* [Server Installation](server)~~
-~~* [Cobbler Setup](cobbler-setup)~~
-~~* [Fabric Setup](fabric-setup)~~
-~~* [Workstation Setup](workstation-setup)~~
+*~~[Getting Started](getting-started)~~
+*~~[Server Installation](server)~~
+*~~[Cobbler Setup](cobbler-setup)~~
+*~~[Fabric Setup](fabric-setup)~~
+*~~[Workstation Setup](workstation-setup)~~
 
 ### Manual Install
 * [Ubuntu Installation](ubuntu-installation)
