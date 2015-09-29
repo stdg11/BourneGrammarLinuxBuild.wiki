@@ -1,7 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-Change password to servradmin!!!
-
 - [Prerequisites](#prerequisites)
 - [Installing Cobbler](#installing-cobbler)
 - [Setup cobbler-web](#setup-cobbler-web)
