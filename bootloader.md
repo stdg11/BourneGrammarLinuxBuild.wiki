@@ -47,3 +47,5 @@ GRUB_DEFAULT="Windows 7 (loader) (on /dev/sda1)"
 ```
 
 **Make sure you run** `sudo update-grub` **after making your changes**
+
+Now move on to [Domain Integration](domain-integration).
