@@ -1,7 +1,7 @@
 # Bootloader
 
 To make Windows the default Operating System on boot, change your grub config. We have also disabled recovery
-options (GRUB_DISABLE_RECOVERY="true") and boot to the command line (GRUB_CMDLINE_LINUX="text").
+options `(GRUB_DISABLE_RECOVERY="true")` and boot to the command line `(GRUB_CMDLINE_LINUX="text")`.
 
 `sudo nano -B /etc/default/grub`
 
