@@ -4,7 +4,7 @@ To enable users dotfiles to follow them as they use different machines we came u
 
 Within the students NTFS home directory mounted at `~/Documents` is a folder called dotfiles. Upon logon the program `dotfiles` is run, this symlinks everything within the users `~/Documents/dotfiles` directory and backs up any replaced dotifles. We had to use this method as we encountered numerous issues mounting the students NTFS home directory at `/home/user/`. The NTFS home directory is hosted on a windows file server.
 
-`/usr/bin/dotfiles`
+Create the following script at `/usr/bin/dotfiles`.
 
 ```bash
 #!/bin/bash
