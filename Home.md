@@ -4,6 +4,8 @@ To explore how this was achieved use the links in the sidebar. To get started an
 
 This repository will grow as our Linux desktop environment expands.
 
+Please be aware this documentation assumes your are familiar with the Linux command line. I can recommend [The Linux Foundation](https://training.linuxfoundation.org/linux-courses) and [Linux Academy](https://linuxacademy.com/linux) if you are not familiar.
+
 ## Features
 
 * Cobbler PXE Boot
