@@ -1,7 +1,9 @@
 ## Mount users Windows Home Directory
 
 To mount the users home directory edit your pam mount configuration. The important line is:
-`<volume options="username=%(USER),user=%(USER),domain=BRGRA,dir_mode=0700,file_mode=0700" fstype="cifs" server="brgras005.bourne-grammar.lincs.sch.uk" path="%(USER)$" mountpoint="~/Documents"/>`
+```bash
+<volume options="username=%(USER),user=%(USER),domain=BRGRA,dir_mode=0700,file_mode=0700" fstype="cifs" server="brgras005.bourne-grammar.lincs.sch.uk" path="%(USER)$" mountpoint="~/Documents"/>
+```
 
 `/etc/security/pam_mount.conf.xml`
 
