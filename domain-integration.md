@@ -57,5 +57,12 @@ Restart sssd
 sudo service sssd restart
 ```
 
+To allow an Active Directory group administrative rights on the machine add the following sudo entry.
+`visudo`
+
+```bash
+%linuxadmins ALL=(ALL:ALL) ALL
+```
+
 All being well you can now login using your Active Directory username and password.
 The next step is to [Mount the users home directory](home-directory).
