@@ -16,7 +16,7 @@ This repository will grow as our Linux desktop environment expands.
 
 ## Getting Started
 
-I would reccomend [setting up a single workstation](ubuntu-installation) before building the [server](getting-started).
+I would recommend [setting up a single workstation](ubuntu-installation) before building the [server](getting-started).
 
 ## Contact
 
