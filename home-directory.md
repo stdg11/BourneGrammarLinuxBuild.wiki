@@ -49,3 +49,5 @@ To mount the users home directory edit your pam mount configuration. The importa
 </pam_mount>
 
 ```
+
+Now move on to [Managing Dotfiles](managing-dotfiles).
