@@ -58,4 +58,4 @@ sudo service sssd restart
 ```
 
 All being well you can now login using your Active Directory username and password.
-The next step is to [Mount the users home directory](home-directory)
+The next step is to [Mount the users home directory](home-directory).
